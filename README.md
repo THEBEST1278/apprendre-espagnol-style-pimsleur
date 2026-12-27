@@ -36,7 +36,7 @@ enregistrements se font dans [record.html](record.html), voir [docs/RECORDING-GU
 
 ## État
 
-- **38 unités, A1 et A2 :** 407 phrases, 38 conversations, 85 phrases nouvelles à écouter, 6 chansons.
+- **50 unités, A1, A2 et B1 :** 551 phrases, 50 conversations, 145 phrases nouvelles à écouter, 12 petits textes, 6 chansons.
 - Chaque phrase doit être relue par un locuteur natif : [docs/REVIEW.md](docs/REVIEW.md).
 
 ## Le paquet Anki

@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Apprendre l'espagnol à l'oreille</title>
   <meta name="description" content="Cours gratuit d'espagnol du Mexique, à l'oreille : écoute, retrouve la phrase à voix haute, entraîne ton oreille aux sons difficiles, et révise avec la répétition espacée.">
-  <link rel="stylesheet" href="app/style.css?v=8">
+  <link rel="stylesheet" href="app/style.css?v=9">
   <link rel="manifest" href="manifest.webmanifest">
   <meta name="theme-color" content="#6f2dbd">
   <link rel="icon" type="image/png" href="app/icons/icon-192.png">
@@ -87,7 +87,7 @@
           <ol id="todaySteps" class="today-steps"></ol>
         </div>
         <div id="ankiNudge" class="card anki-nudge">
-          <p class="small"><b>Révision en plus avec Anki.</b> Tout ce cours existe aussi en paquet <a href="https://apps.ankiweb.net/" target="_blank" rel="noopener">Anki</a>, avec le même audio : plus de pratique sur ton téléphone ou ton ordinateur, en complément des leçons d'ici. <a href="https://github.com/THEBEST1278/apprendre-espagnol-style-pimsleur/releases/download/anki/Apprendre-l-espagnol-a-l-oreille.apkg">Télécharger le paquet</a> <span class="muted">(18 Mo)</span></p>
+          <p class="small"><b>Révision en plus avec Anki.</b> Tout ce cours existe aussi en paquet <a href="https://apps.ankiweb.net/" target="_blank" rel="noopener">Anki</a>, avec le même audio : plus de pratique sur ton téléphone ou ton ordinateur, en complément des leçons d'ici. <a href="https://github.com/THEBEST1278/apprendre-espagnol-style-pimsleur/releases/download/anki/Apprendre-l-espagnol-a-l-oreille.apkg">Télécharger le paquet</a> <span class="muted">(29 Mo)</span></p>
           <button id="ankiNudgeHide" class="link" type="button" aria-label="Masquer">✕</button>
         </div>
         <script>
@@ -130,6 +130,7 @@
       <nav class="seg" role="tablist" aria-label="Leçons par niveau">
         <button role="tab" data-pane="A1">A1 · Débutant</button>
         <button role="tab" data-pane="A2">A2 · Élémentaire</button>
+        <button role="tab" data-pane="B1">B1 · Intermédiaire</button>
       </nav>
       <p class="eyebrow">Parler · <span id="statTalk">0</span> leçons faites</p>
       <h1 class="next-title" id="talkNext"></h1>
@@ -139,6 +140,7 @@
 
       <div class="pane" data-pane="A1" role="tabpanel"><div id="lessonListA1"></div></div>
       <div class="pane" data-pane="A2" role="tabpanel" hidden><div id="lessonListA2"></div></div>
+      <div class="pane" data-pane="B1" role="tabpanel" hidden><div id="lessonListB1"></div></div>
     </section>
     <section id="song" class="view" hidden>
       <h1>Chansons</h1>
@@ -358,7 +360,7 @@
         <div class="card">
           <h2 class="card-title">Paquet Anki</h2>
           <p class="small">Envie de réviser plus entre les leçons ? Toutes les phrases, les répliques des conversations, les phrases nouvelles, les familles de mots et les sons de ce cours existent aussi en paquet <a href="https://apps.ankiweb.net/" target="_blank" rel="noopener">Anki</a>, avec un sous-paquet par unité et les mêmes enregistrements. Chaque phrase a deux cartes : du français vers l'espagnol et de l'espagnol vers le français. Si tu télécharges un paquet plus récent, l'importer met tes cartes à jour et garde ta progression.</p>
-          <p class="small"><a href="https://github.com/THEBEST1278/apprendre-espagnol-style-pimsleur/releases/download/anki/Apprendre-l-espagnol-a-l-oreille.apkg">Télécharger le paquet Anki</a> (environ 18 Mo)</p>
+          <p class="small"><a href="https://github.com/THEBEST1278/apprendre-espagnol-style-pimsleur/releases/download/anki/Apprendre-l-espagnol-a-l-oreille.apkg">Télécharger le paquet Anki</a> (environ 29 Mo)</p>
         </div>
         <div class="card">
           <h2 class="card-title">Comment ça marche</h2>
@@ -487,20 +489,20 @@
     <button id="wordCardClose" class="icon wc-close" aria-label="Fermer">✕</button>
     <div id="wordCardBody"></div>
   </div>
-  <script src="app/lang.js?v=8"></script>
-  <script src="app/course.js?v=8"></script>
-  <script src="app/dialogues.js?v=8"></script>
-  <script src="app/songs.js?v=8"></script>
-  <script src="app/letters.js?v=8"></script>
-  <script src="app/audio-manifest.js?v=8"></script>
-  <script src="app/audio-timing.js?v=8"></script>
-  <script src="app/audio-fixed.js?v=8"></script>
-  <script src="app/native-audio.js?v=8"></script>
-  <script src="app/etymology.js?v=8"></script>
-  <script src="app/lexicon.js?v=8"></script>
-  <script src="app/tones.js?v=8"></script>
-  <script src="app/drills.js?v=8"></script>
-  <script src="app/texts.js?v=8"></script>
-  <script src="app/app.js?v=8"></script>
+  <script src="app/lang.js?v=9"></script>
+  <script src="app/course.js?v=9"></script>
+  <script src="app/dialogues.js?v=9"></script>
+  <script src="app/songs.js?v=9"></script>
+  <script src="app/letters.js?v=9"></script>
+  <script src="app/audio-manifest.js?v=9"></script>
+  <script src="app/audio-timing.js?v=9"></script>
+  <script src="app/audio-fixed.js?v=9"></script>
+  <script src="app/native-audio.js?v=9"></script>
+  <script src="app/etymology.js?v=9"></script>
+  <script src="app/lexicon.js?v=9"></script>
+  <script src="app/tones.js?v=9"></script>
+  <script src="app/drills.js?v=9"></script>
+  <script src="app/texts.js?v=9"></script>
+  <script src="app/app.js?v=9"></script>
 </body>
 </html>

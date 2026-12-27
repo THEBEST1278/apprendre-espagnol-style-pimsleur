@@ -26,3 +26,9 @@ De 15 à 30 minutes par jour.
 
 - **Sons › Lire :** les phrases que tu sais déjà à l'oreille, écrites en espagnol, à lire à voix haute.
 - Unités 23 à 28, puis le niveau A2 : le passé, les projets, vouloir et devoir, ta journée, raconter une histoire.
+
+## Ensuite : B1
+
+Unités 39 à 50 : raconter avec *fui* et *iba*, les souhaits (*quiero que vengas*), les si (*si tuviera tiempo, iría*) et
+des situations réelles, comme louer un logement ou un entretien d'embauche. Les conversations sont plus longues. Si les
+verbes te semblent trop nombreux, reviens d'abord une semaine aux unités 29 à 38.
