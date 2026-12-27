@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 719 of 723 recorded so far.
+For a man: these are the forms a man says. 719 of 739 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -923,3 +923,24 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `dcbe4dd31e` | corazón | ko-ra-SONN | example for ó: cœur | yes |
 | `56a08b6dae` | música | MOU-si-ka | name of ú (letter) | yes |
 | `413b54cff6` | número | NOU-mé-ro | example for ú: numéro | yes |
+
+## Short texts
+
+| File name | Spanish | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `bcd2bfb956` | abierto | a-BYÈR-to | Des panneaux en ville: Ouvert |  |
+| `dc83b01423` | cerrado hoy | sé-RRA-do oï | Des panneaux en ville: Fermé aujourd'hui |  |
+| `0b38ae7555` | salida | sa-LI-da | Des panneaux en ville: Sortie |  |
+| `1d7f53dfb1` | baño | BA-gno | Des panneaux en ville: Toilettes |  |
+| `fb430e74e5` | farmacia | far-MA-sya | Des panneaux en ville: Pharmacie |  |
+| `a604b86418` | ¡hola! perdón, llego tarde. | ¡O-la! pèr-DONN, YÉ-go TAR-dé. | Un ami en retard: Salut ! Désolé, je suis en retard. |  |
+| `ea8963a5c6` | está lloviendo mucho. | èss-TA yo-BYÈNN-do MOU-tcho. | Un ami en retard: Il pleut beaucoup. |  |
+| `8f64164d97` | estoy en el camión. | èss-TOÏ ènn èl ka-MYONN. | Un ami en retard: Je suis dans le bus. |  |
+| `653607a518` | llego al café en diez minutos. | YÉ-go al ka-FÉ ènn dyèss mi-NOU-toss. | Un ami en retard: Je serai au café dans dix minutes. |  |
+| `3515e495e6` | ¡tengo mucha hambre! ¡hasta luego! | ¡TÈNN-go MOU-tcha AMM-bré! ¡ASS-ta LWÉ-go! | Un ami en retard: J'ai très faim ! À bientôt ! |  |
+| `e6034f169e` | un día, Lupita fue al mercado. | ounn DI-a, lou-PI-ta fwé al mèr-KA-do. | Le portefeuille perdu: Un jour, Lupita est allée au marché. |  |
+| `90cc4bf69f` | de repente dijo: "¿dónde está mi cartera?" | dé rré-PÈNN-té DI-kho: "¿DONN-dé èss-TA mi kar-TÉ-ra?" | Le portefeuille perdu: Soudain, elle a dit : « Où est mon portefeuille ? » |  |
+| `7aa03499da` | estaba muy preocupada. | èss-TA-ba mouï pré-o-kou-PA-da. | Le portefeuille perdu: Elle était très inquiète. |  |
+| `58eec6f4b1` | un señor dijo: "¿es su cartera?" | ounn sé-GNOR DI-kho: "¿èss sou kar-TÉ-ra?" | Le portefeuille perdu: Un homme a dit : « C'est votre portefeuille ? » |  |
+| `da6a9fe21a` | "¡sí! ¡gracias!", dijo Lupita. | "¡si! ¡GRA-syass!", DI-kho lou-PI-ta. | Le portefeuille perdu: « Oui ! Merci ! » a dit Lupita. |  |
+| `a534af8794` | al final estaba contenta. "¡gracias a Dios!" | al fi-NAL èss-TA-ba konn-TÈNN-ta. "¡GRA-syass a dyoss!" | Le portefeuille perdu: À la fin, elle était contente. « Dieu merci ! » |  |

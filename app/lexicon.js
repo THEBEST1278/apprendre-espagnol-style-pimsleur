@@ -601,3 +601,25 @@ window.LEXICON = {
   "yo": {"en":"je, moi","match":["je","moi"]},
   "zócalo": {"en":"place principale","match":["place principale","place","principale"]},
 };
+
+// Words of the short texts (texts.js).
+Object.assign(window.LEXICON, {
+  "Ana": { en: "Ana (un prénom)", match: ["ana"] },
+  "ve": { en: "va ! (à un ami)", match: ["va"] },
+  "mercado": { en: "un marché", match: ["marché"] },
+  "necesitamos": { en: "nous avons besoin de", match: ["nous"] },
+  "huevos": { en: "des œufs", match: ["des œufs"] },
+  "compres": { en: "(n')achète (pas)", match: ["achète"] },
+  "pescado": { en: "du poisson (à manger)", match: ["poisson"] },
+  "buena": { en: "bonne", match: ["bonne"] },
+  "barata": { en: "bon marché", match: ["bon marché"] },
+  "amor": { en: "amour, mon amour", match: ["mon"] },
+  "fiebre": { en: "de la fièvre", match: ["de la fièvre"] },
+  "toma": { en: "bois, prends", match: ["bois"] },
+  "duerme": { en: "dors ! ; (il, elle) dort", match: ["dors"] },
+  "vayas": { en: "(ne) va (pas)", match: ["va"] },
+  "Lupita": { en: "Lupita (un prénom, de Guadalupe)", match: ["lupita"] },
+  "dijo": { en: "(il, elle) a dit", match: ["a dit"] },
+  "estaba": { en: "(il, elle) était", match: ["était"] },
+  "señor": { en: "un monsieur", match: [] },
+});
