@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 719 of 739 recorded so far.
+For a man: these are the forms a man says. 718 of 742 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -130,8 +130,9 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | File name | Spanish | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
 | `aa5d0afa6b` | quiero | KYÉ-ro | je veux | yes |
-| `006f9619a6` | quisiera un agua, por favor | ki-SYÉ-ra ounn A-gwa, por fa-BOR | je voudrais de l'eau, s'il vous plaît | yes |
+| `558a30f1b9` | le encargo un agua, por favor | lé ènn-KAR-go ounn A-gwa, por fa-BOR | je voudrais de l'eau, s'il vous plaît |  |
 | `7bd703cd22` | un agua, por favor | ounn A-gwa, por fa-BOR | part of: je voudrais de l'eau, s'il vous plaît | yes |
+| `006f9619a6` | quisiera un agua, por favor |  | example in the note for: je voudrais de l'eau, s'il vous plaît | yes |
 | `41cdc98fce` | no quiero | no KYÉ-ro | je ne veux pas | yes |
 | `2fb92ddcf2` | ¿quieres café? | ¿KYÉ-rèss ka-FÉ? | tu veux du café ? | yes |
 | `fd3d44f63d` | tengo | TÈNN-go | j'ai | yes |
@@ -517,7 +518,8 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `3ea6f416da` | soy yo | soï yo | c'est moi | yes |
 | `89dd78f57a` | ¿me escuchas? | ¿mé èss-KOU-tchass? | tu m'entends ? | yes |
 | `1cbe606ab1` | no te escucho | no té èss-KOU-tcho | je ne t'entends pas | yes |
-| `8f82408f0b` | te llamo luego | té YA-mo LWÉ-go | je te rappelle plus tard | yes |
+| `59a253cd68` | ahorita te marco | a-o-RI-ta té MAR-ko | je te rappelle plus tard |  |
+| `8f82408f0b` | te llamo luego |  | example in the note for: je te rappelle plus tard | yes |
 | `5bda2f3d36` | mándame un mensaje | MANN-da-mé ounn mènn-SA-khé | envoie-moi un message | yes |
 | `88c58bfc5c` | por WhatsApp | por WATSS-ap | sur WhatsApp | yes |
 | `e5f9c84a49` | hablamos luego | a-BLA-moss LWÉ-go | on se parle plus tard | yes |
@@ -525,7 +527,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `c10e2f183d` | ¡hola! soy yo. ¿me escuchas? | ¡O-la! soï yo. ¿mé èss-KOU-tchass? | conversation: Salut ! C'est moi. Tu m'entends ? | yes |
 | `c7670fffeb` | ¿quién habla? no te escucho. | ¿kyènn A-bla? no té èss-KOU-tcho. | conversation: Qui est à l'appareil ? Je ne t'entends pas. | yes |
 | `d0a1ae1677` | ¡soy yo, tu amigo! | ¡soï yo, tou a-MI-go! | conversation: C'est moi, ton ami ! | yes |
-| `16573ccba8` | ah, perdón. te llamo luego. | a, pèr-DONN. té YA-mo LWÉ-go. | conversation: Ah, pardon. Je te rappelle plus tard. | yes |
+| `d628623619` | ah, perdón. ahorita te marco. | a, pèr-DONN. a-o-RI-ta té MAR-ko. | conversation: Ah, pardon. Je te rappelle plus tard. |  |
 | `7396604c4c` | mejor mándame un mensaje por WhatsApp. | mé-KHOR MANN-da-mé ounn mènn-SA-khé por WATSS-ap. | conversation: Envoie-moi plutôt un message sur WhatsApp. | yes |
 | `5e1c65f132` | sale. hablamos luego. | SA-lé. a-BLA-moss LWÉ-go. | conversation: D'accord. On se parle plus tard. | yes |
 
@@ -739,6 +741,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `4edc2ee496` | perdón, no puedo | pèr-DONN, no PWÉ-do | pardon, je ne peux pas | yes |
 | `247bc8bce5` | la próxima | la PROK-si-ma | la prochaine fois | yes |
 | `540a910384` | me apunto | mé a-POUNN-to | je suis partant, je viens | yes |
+| `b784de51e6` | confirmo |  | example in the note for: je suis partant, je viens |  |
 | `42575ee8bc` | hay una fiesta el sábado. ¿vas a venir? | aï OU-na FYÈSS-ta èl SA-ba-do. ¿bass a bé-NIR? | conversation: Il y a une fête samedi. Tu vas venir ? | yes |
 | `609bada862` | ¿quién va? | ¿kyènn ba? | conversation: Qui y va ? | yes |
 | `b3e8ffb3cc` | mis amigos. mi hermano también viene. te va a encantar. | miss a-MI-goss. mi èr-MA-no tamm-BYÈNN BYÉ-né. té ba a ènn-kann-TAR. | conversation: Mes amis. Mon frère vient aussi. Tu vas adorer. | yes |

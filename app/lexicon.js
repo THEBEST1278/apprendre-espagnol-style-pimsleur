@@ -622,4 +622,7 @@ Object.assign(window.LEXICON, {
   "dijo": { en: "(il, elle) a dit", match: ["a dit"] },
   "estaba": { en: "(il, elle) était", match: ["était"] },
   "señor": { en: "un monsieur", match: [] },
+  "encargo": { en: "je vous confie, je commande", match: ["voudrais"] },
+  "marco": { en: "je compose (un numéro), j'appelle", match: ["rappelle"] },
+  "confirmo": { en: "je confirme, je viens", match: ["confirme"] },
 });

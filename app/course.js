@@ -104,7 +104,7 @@ window.COURSE = {
       key: 'want-have-can', level: 'A1', title: 'Unité 5 · Vouloir, avoir, pouvoir',
       items: [
         { id: 'i-want', en: 'je veux', th: 'quiero', rom: 'KYÉ-ro' },
-        { id: 'id-like-water', en: 'je voudrais de l\'eau, s\'il vous plaît', th: 'quisiera un agua, por favor', rom: 'ki-SYÉ-ra ounn A-gwa, por fa-BOR', parts: [{ th: 'un agua, por favor', rom: 'ounn A-gwa, por fa-BOR' }], note: [{ en: 'Quisiera, je voudrais, est la façon polie de demander quelque chose.' }] },
+        { id: 'id-like-water', en: 'je voudrais de l\'eau, s\'il vous plaît', th: 'le encargo un agua, por favor', rom: 'lé ènn-KAR-go ounn A-gwa, por fa-BOR', parts: [{ th: 'un agua, por favor', rom: 'ounn A-gwa, por fa-BOR' }], note: [{ en: 'Le encargo, c\'est ce qu\'on dit au Mexique pour commander, littéralement : je vous confie. Plus doux :' }, { th: 'quisiera un agua, por favor' }] },
         { id: 'dont-want', en: 'je ne veux pas', th: 'no quiero', rom: 'no KYÉ-ro' },
         { id: 'want-coffee', en: 'tu veux du café ?', th: '¿quieres café?', rom: '¿KYÉ-rèss ka-FÉ?' },
         { id: 'i-have', en: 'j\'ai', th: 'tengo', rom: 'TÈNN-go' },
@@ -370,7 +370,8 @@ window.COURSE = {
         { id: 'its-me', en: 'c\'est moi', th: 'soy yo', rom: 'soï yo' },
         { id: 'hear-me', en: 'tu m\'entends ?', th: '¿me escuchas?', rom: '¿mé èss-KOU-tchass?' },
         { id: 'cant-hear', en: 'je ne t\'entends pas', th: 'no te escucho', rom: 'no té èss-KOU-tcho' },
-        { id: 'call-back', en: 'je te rappelle plus tard', th: 'te llamo luego', rom: 'té YA-mo LWÉ-go' },
+        { id: 'call-back', en: 'je te rappelle plus tard', th: 'ahorita te marco', rom: 'a-o-RI-ta té MAR-ko',
+          note: [{ en: 'Marcar, c\'est composer un numéro. On dit aussi :' }, { th: 'te llamo luego' }] },
         { id: 'send-message', en: 'envoie-moi un message', th: 'mándame un mensaje', rom: 'MANN-da-mé ounn mènn-SA-khé' },
         { id: 'whatsapp', en: 'sur WhatsApp', th: 'por WhatsApp', rom: 'por WATSS-ap' },
         { id: 'talk-later', en: 'on se parle plus tard', th: 'hablamos luego', rom: 'a-BLA-moss LWÉ-go' },
@@ -524,7 +525,8 @@ window.COURSE = {
         { id: 'hope-so', en: 'j\'espère, si seulement', th: 'ojalá', rom: 'o-kha-LA', note: [{ en: 'De l\'arabe : si Dieu le veut. L\'espagnol l\'a gardé depuis huit cents ans.' }] },
         { id: 'cant-sorry', en: 'pardon, je ne peux pas', th: 'perdón, no puedo', rom: 'pèr-DONN, no PWÉ-do' },
         { id: 'next-time', en: 'la prochaine fois', th: 'la próxima', rom: 'la PROK-si-ma' },
-        { id: 'count-me-in', en: 'je suis partant, je viens', th: 'me apunto', rom: 'mé a-POUNN-to' },
+        { id: 'count-me-in', en: 'je suis partant, je viens', th: 'me apunto', rom: 'mé a-POUNN-to',
+          note: [{ en: 'Ou, pour répondre à une invitation :' }, { th: 'confirmo' }] },
       ],
     },
     {
